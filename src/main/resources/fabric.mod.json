@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "railswap",
+	"version": "${version}",
+	"name": "Rail Swap",
+	"description": "After placing a powered rail, switches your hotbar to a TNT minecart after a configurable delay. Client-side only; uses the normal hotbar-select behaviour.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.railswap.client.RailSwapClient"],
+		"modmenu": ["com.railswap.client.RailSwapModMenu"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": { "modmenu": "*" }
+}
